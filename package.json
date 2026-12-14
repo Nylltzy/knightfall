@@ -1,0 +1,32 @@
+{
+  "name": "knightfall",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Knight Conquest — a hand-drawn 2.5D beat-'em-up with 7 castle stages, towering bosses, juggling combos, elemental magic, 4-player online co-op with smart bots, Arena PvP, and the Daily Gauntlet.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:realtime": "wrangler dev --local -c freebuff-realtime/wrangler.jsonc --inspector-port 9230",
+    "build": "vite build && node scripts/postbuild.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test tests",
+    "bench": "bun run scripts/bench.ts"
+  },
+  "dependencies": {
+    "hono": "^4.13.0",
+    "lucide-react": "^1.60.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.64.0",
+    "@cloudflare/workers-types": "^5.20261019.0",
+    "@types/bun": "^1.3.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.3.0",
+    "wrangler": "^4.151.0"
+  }
+}
